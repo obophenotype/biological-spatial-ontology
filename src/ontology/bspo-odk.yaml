@@ -2,7 +2,9 @@ id: bspo
 title: "Biological Spatial Ontology"
 github_org: obophenotype
 repo: biological-spatial-ontology
-report_fail_on: ERROR
+git_main_branch: master
+workflows:
+  - qc
 edit_format: owl
 export_formats:
   - owl

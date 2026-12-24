@@ -1,3 +1,6 @@
+# ODK-managed rules, do not modify
+# If you need to add your own ignore rules, you may do so below
+# the "End ODK-managed rules" marker at the end of this file.
 .DS_Store
 semantic.cache
 bin/
@@ -6,13 +9,34 @@ bin/
 *.tmp.obo
 *.tmp.owl
 *.tmp.json
+*-relation-graph.tsv.gz
+.template.db
+
+.github/token.txt
+
+/bspo.owl
+/bspo.obo
+/bspo.json
+/bspo.db
+/bspo-base.*
+/bspo-basic.*
+/bspo-full.*
+/bspo-simple.*
+/bspo-simple-non-classified.*
+/mappings/
+/patterns/
+/reports/
+/subsets/
+/bridges/
 
 src/ontology/mirror
 src/ontology/mirror/*
 src/ontology/reports/*
+!src/ontology/reports/release-diff.md
 src/ontology/bspo.owl
 src/ontology/bspo.obo
 src/ontology/bspo.json
+src/ontology/bspo.db
 src/ontology/bspo-base.*
 src/ontology/bspo-basic.*
 src/ontology/bspo-full.*
@@ -26,10 +50,16 @@ src/ontology/ontologyterms.txt
 src/ontology/simple_seed.txt
 src/ontology/patterns
 src/ontology/merged-bspo-edit.owl
+src/ontology/bspo-edit.properties
+src/ontology/bridges
 
 src/ontology/target/
 src/ontology/tmp/*
+!src/ontology/tmp/.gitkeep
 !src/ontology/tmp/README.md
+
+src/ontology/run.sh.conf
+src/ontology/run.sh.env
 
 src/ontology/imports/*_terms_combined.txt
 
@@ -37,6 +67,12 @@ src/patterns/data/**/*.ofn
 src/patterns/data/**/*.txt
 src/patterns/pattern_owl_seed.txt
 src/patterns/all_pattern_terms.txt
+
+# End of ODK-managed rules
+
+
+
+
+
+
 src/ontology/bspo-base.owl
-src/ontology/bspo.obo
-src/ontology/bspo.owl
