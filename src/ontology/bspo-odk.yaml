@@ -5,7 +5,6 @@ repo: biological-spatial-ontology
 git_main_branch: master
 workflows:
   - qc
-report_fail_on: ERROR
 edit_format: owl
 export_formats:
   - owl
